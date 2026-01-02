@@ -1,0 +1,266 @@
+body {
+    background-color: white;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(30, 2, 52);
+    color: white;
+    padding: 10px 0;
+    background-image: linear-gradient(to right, blue, black);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "Playwrite AU QLD", cursive;
+}
+
+nav ul {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+nav ul li {
+    list-style-type: none;
+    font-size: 27px;
+    font-family: "Roboto", sans-serif;
+
+}
+nav ul li a{
+    text-decoration: none;
+    color:white;
+    
+
+}
+nav ul li a:hover{
+    text-decoration: none;
+    color:rgb(41, 198, 169);
+    transition: all 0.5s;
+
+}
+
+.hero {
+    background-image: linear-gradient(to right, rgb(61, 83, 220), rgb(43, 195, 208));
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 130px;
+    font-family: "Roboto", sans-serif;
+
+}
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero-left .one {
+    font-size: 60px;
+    color: rgb(47, 29, 146);
+    font-family: bolder;
+}
+
+.hero-left .two {
+    font-size: 40px;
+}
+
+.bold {
+    font-weight: bolder;
+}
+
+.hero-right {
+    display: flex;
+    width: 250px;
+    height: 350px;
+    justify-content: center;
+}
+
+.hero-right img {
+
+    height: auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+}
+
+.btncontainer {
+    padding: 19px 0;
+}
+
+.btn {
+    background-color: blueviolet;
+    color: white;
+    padding: 7px 9px;
+    border-radius: 9px;
+    border: 2px solid black;
+    cursor: pointer;
+    font-size: 17px;
+    margin: 0 2px;
+    font-weight: bolder;
+    transition: all 0.5s;
+}
+.btn:hover {
+    background-color: rgb(195, 33, 168);
+}
+
+.project {
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(to right, rgb(23, 209, 175), rgb(71, 98, 196));
+    font-family:"Roboto", sans-serif;
+    padding: 22px 0;
+    border-top: 2px solid rgb(41, 198, 169);
+
+}
+
+.project-image img {
+    width: 40.5vw;
+    padding: 30px;
+    border-radius: 424px;
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+}
+
+.project-info .text {
+    font-size: 27px;
+    font-weight: bolder;
+    padding: 10px 0;
+
+}
+
+.project-info p {
+    padding: 6px 0;
+    font-size: 20px;
+}
+.row-reverse {
+    flex-direction: row-reverse;
+}
+footer {
+    background-color: rgb(26, 10, 63);
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+}
+@media screen and(max-width:950px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap:12px;
+    }
+    .hero {
+        flex-direction: column-reverse;
+        gap:12px;
+    }
+    .hero-left{
+        align-items: center;
+    }
+    .project {
+        padding: 1px;
+    }
+}
+@media screen and(max-width:650px) {
+    .hero-left .one {
+        font-size: 40px;
+        text-align: center;
+    }
+    .hero-left .two {
+        font-size: 30px;
+        text-align: center;
+    }
+    .project {
+        flex-direction: column;
+    }
+    .project-image img {
+        width: 80vw;
+        margin: 15px 35px;
+    }
+    .project-info {
+        padding: 15px 23px;
+    }
+}
+main {
+    min-height: 100vh;
+    padding: 60px 80px;
+    box-sizing: border-box;
+}
+.service-section {
+    min-height:100vh;
+    background-image: linear-gradient(to right, rgb(61, 83, 220), rgb(43, 195, 208));
+
+}
+.services {
+    padding: 25px;
+}
+.services .text h1 {
+    padding: 20px 0;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, rgb(61, 83, 220), rgb(43, 195, 208));
+}
+.service1 #serv1 {
+    padding: 10px 0;
+}
+.service1 #serv {
+    padding: 10px 0;
+    font-size: 20px;
+}
+.service2 #serv2 {
+    padding: 10px 0;
+}
+.service2 #servv {
+    padding: 10px 0;
+    font-size: 20px;
+}
+.service3 #serv3 {
+    padding: 10px 0;
+}
+.service3 #servvv {
+    padding: 10px 0;
+    font-size: 20px;
+}
+.contacts .text h1 {
+    padding: 10px 0;
+}
+.contact1 #cont1 {
+    padding:10px 0;
+    font-size: 20px;
+}
+.contact2 #cont2 {
+    padding:5px 0;
+    font-size: 20px;
+}
+.about .text{
+    padding: 10px 0;
+
+}
+
+.aboutt h2 {
+    padding: 10px 0;
+}
+.aboutt #para1 {
+    font-size: 20px;
+    padding: 6px 0;
+}
+.aboutt #para2 {
+    font-size: 20px;
+    padding:6px 0;
+}
